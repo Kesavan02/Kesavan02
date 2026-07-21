@@ -4,7 +4,6 @@
 
 <p>
   <a href="mailto:keshavsreenivas@gmail.com"><img src="https://img.shields.io/badge/Email-keshavsreenivas@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="tel:+919629637971"><img src="https://img.shields.io/badge/Phone-+91%209629637971-0D9488?style=flat-square&logo=whatsapp&logoColor=white" alt="Phone" /></a>
   <a href="https://linkedin.com/in/kesavan-k-224b09253"><img src="https://img.shields.io/badge/LinkedIn-Kesavan_K-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a><img src="https://img.shields.io/badge/Location-Tiruttani%2C%20Tamil%20Nadu-F59E0B?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" /></a>
 </p>
