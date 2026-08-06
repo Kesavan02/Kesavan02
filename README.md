@@ -19,7 +19,7 @@
 </blockquote>
 
 <p>
-  Currently interning as a <strong>Mobile &amp; Web Application Developer</strong> at <strong>Brix Network Private Limited</strong>, where I build production-grade Flutter applications with complex state management, real-time data sync, and enterprise-scale infrastructure.
+  Currently interning as a <strong>Application Developer Intern</strong> at <strong>Brix Network Private Limited</strong>, where I build production-grade Flutter applications with complex state management, real-time data sync, and enterprise-scale infrastructure.
 </p>
 
 <hr>
